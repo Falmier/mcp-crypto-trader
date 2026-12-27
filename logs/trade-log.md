@@ -15,3 +15,4 @@ Append new completed trades below (newest at top or chronological — bot prefer
 - **Notional:** \~$4.99
 - **Notes:** Initial dip buy (\~2.5% daily dip). Resting GTC sell later set at $0.1237 (\~4% mark).
 - **Status:** Open as of setup.
+Add trade log
